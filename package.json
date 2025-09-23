@@ -1,0 +1,11 @@
+{
+    "name": "slack-socket-relay",
+    "private": true,
+    "type": "module",
+    "scripts": { "start": "node app.js" },
+    "dependencies": {
+      "@slack/bolt": "^3.18.0",
+      "axios": "^1.7.0"
+    }
+  }
+  
